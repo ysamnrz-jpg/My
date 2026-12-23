@@ -1,0 +1,313 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#100d19">
+<meta name="description" content="Yasaman Razavi — Junior Game UI/UX Artist and Unreal Engine Developer. Selected self-initiated game UI concepts and development experience.">
+<title>Yasaman Razavi — Game UI/UX Portfolio</title>
+
+<style>
+:root{--bg:#100d19;--panel:#1b1727;--panel2:#231c31;--pink:#ff70bd;--pink2:#ff9bd1;--violet:#a88bff;--text:#f8f2fb;--muted:#b9aec7;--line:#ffffff18;--green:#73d6a0;--max:1160px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(ellipse at 75% 0%,#3a2350 0,transparent 35%),var(--bg);color:var(--text);font:16px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(var(--max),calc(100% - 44px));margin:auto}
+.nav{position:sticky;top:0;z-index:10;background:#100d19df;backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+.navin{height:74px;display:flex;align-items:center;justify-content:space-between}
+.brand{font-weight:850;letter-spacing:-.04em;font-size:19px}
+.brand b{color:var(--pink)}
+.links{display:flex;gap:26px;color:var(--muted);font-size:14px}
+.links a:hover{color:var(--pink)}
+.pill{display:inline-flex;align-items:center;gap:9px;padding:12px 20px;border-radius:999px;background:linear-gradient(110deg,var(--pink),#d98cff);color:#251329;font-weight:800;box-shadow:0 8px 30px #ff70bd30}
+.hero{padding:68px 0 62px;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;width:420px;height:420px;border-radius:50%;background:#a45cff18;filter:blur(75px);right:0;top:0;pointer-events:none}
+.hero-grid{display:grid;grid-template-columns:1.04fr .96fr;gap:38px;align-items:center}
+.eyebrow{color:var(--pink);font-weight:750;letter-spacing:.13em;text-transform:uppercase;font-size:12px}
+.hero h1{font-size:clamp(48px,7vw,82px);line-height:.98;letter-spacing:-.065em;margin:18px 0}
+.hero h1 span{color:var(--pink)}
+.lead{font-size:18px;color:#d4c9df;max-width:570px}
+.actions{display:flex;gap:13px;flex-wrap:wrap;margin:28px 0}
+.outline{border:1px solid #ffffff30;border-radius:999px;padding:11px 19px;color:#f7eafa;font-weight:700}
+.status{color:var(--muted);font-size:13px}
+.status i{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--green);margin-right:8px}
+.hero-art{position:relative;border:1px solid #ffffff20;border-radius:28px;overflow:hidden;box-shadow:0 25px 90px #0008;min-height:400px;background:#21172c}
+.hero-art img{width:100%;height:100%;min-height:400px;object-fit:cover;object-position:top center;display:block;opacity:.94}
+.art-label{position:absolute;bottom:15px;left:15px;padding:9px 13px;border-radius:12px;background:#100d19d9;border:1px solid #ffffff25;font-size:12px;color:#f4d8eb}
+.section{padding:68px 0;border-top:1px solid var(--line)}
+.section-head{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:28px}
+.kicker{color:var(--pink);font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
+.section h2{font-size:clamp(30px,4vw,43px);letter-spacing:-.045em;line-height:1.1;margin:7px 0}
+.sub{color:var(--muted);max-width:650px;margin:0}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.panel{background:linear-gradient(145deg,#211b2e,#171321);border:1px solid var(--line);border-radius:20px;padding:25px}
+.panel p{color:#d1c6dc}
+.tagrow{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.tag{border:1px solid #ffffff20;background:#ffffff08;border-radius:999px;padding:7px 12px;color:#e8ddec;font-size:12px}
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.skill{padding:18px 14px;border:1px solid var(--line);border-radius:16px;background:#ffffff08}
+.skill strong{display:block;margin-bottom:4px}
+.skill small{color:var(--muted)}
+.projects{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.project{background:linear-gradient(150deg,#282039,#171321);border:1px solid var(--line);border-radius:19px;overflow:hidden;transition:.2s transform,.2s border-color}
+.project:hover{transform:translateY(-5px);border-color:#ff70bd80}
+.mock{height:190px;padding:16px;background:radial-gradient(circle at 75% 15%,#7d4da8 0,transparent 40%),linear-gradient(135deg,#263a62,#171426);display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
+.mock.race{background:radial-gradient(circle at 80% 10%,#b86b64,transparent 35%),linear-gradient(135deg,#52334d,#18223b)}
+.mock.fantasy{background:radial-gradient(circle at 70% 20%,#b18be4,transparent 36%),linear-gradient(135deg,#304b58,#201831)}
+.phone{width:118px;height:158px;border:3px solid #f7eaffaa;border-radius:16px;background:#100d1de8;padding:10px;box-shadow:0 12px 30px #0008;transform:rotate(-5deg)}
+.phone.wide{width:190px;height:122px;transform:rotate(3deg)}
+.ui-top{height:10px;width:60%;background:var(--pink);border-radius:5px;margin-bottom:10px}
+.ui-line{height:7px;background:#ffffff33;border-radius:5px;margin:7px 0}
+.ui-button{height:19px;border-radius:6px;background:linear-gradient(90deg,#ff70bd,#a88bff);margin-top:12px}
+.ui-circles{display:flex;gap:6px;margin-top:10px}
+.ui-circles i{width:24px;height:24px;border-radius:7px;background:#ffffff25}
+.mocknote{position:absolute;bottom:12px;left:14px;font-size:10px;color:#ffffffb8;letter-spacing:.1em;text-transform:uppercase}
+.projectbody{padding:19px}
+.projectbody h3{margin:0 0 5px;font-size:18px}
+.projectbody p{margin:0;color:var(--muted);font-size:13px}
+.concept{display:inline-block;margin-top:13px;color:var(--pink2);font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase}
+.timeline{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.item{padding:22px;border-left:2px solid var(--pink);background:#ffffff06;border-radius:0 15px 15px 0}
+.item h3{margin:0 0 4px}
+.item .meta{color:var(--pink2);font-size:12px;font-weight:700}
+.item p{color:var(--muted);margin:8px 0 0}
+.note{font-size:12px;color:#c7b9d1;border:1px dashed #ffffff30;padding:14px 16px;border-radius:12px;margin-top:18px}
+.contact{background:linear-gradient(120deg,#30203f,#171321);border:1px solid #ffffff20;border-radius:24px;padding:34px;display:flex;align-items:center;justify-content:space-between;gap:25px}
+.contact h2{margin:0 0 8px}
+.contact p{margin:0;color:var(--muted)}
+footer{padding:30px 0;color:#8f839d;font-size:12px;text-align:center}
+.mobile{display:none}
+@media(max-width:800px){
+.links{display:none}
+.mobile{display:inline}
+.hero-grid,.about-grid,.timeline{grid-template-columns:1fr}
+.hero{padding-top:45px}
+.hero-art{min-height:300px}
+.hero-art img{min-height:300px}
+.projects{grid-template-columns:1fr 1fr}
+.skills{grid-template-columns:repeat(2,1fr)}
+.contact{align-items:flex-start;flex-direction:column}
+}
+@media(max-width:520px){
+.wrap{width:min(100% - 30px,var(--max))}
+.projects{grid-template-columns:1fr}
+.hero h1{font-size:54px}
+.section{padding:50px 0}
+.section-head{align-items:flex-start;flex-direction:column}
+.navin{height:64px}
+.pill{padding:10px 15px;font-size:13px}
+}
+</style>
+</head>
+<body>
+<header class="nav">
+<div class="wrap navin">
+<a class="brand" href="#home">YASAMAN <b>RAZAVI</b></a>
+<nav class="links">
+<a href="#about">About</a>
+<a href="#work">Portfolio</a>
+<a href="#skills">Skills</a>
+<a href="#experience">Experience</a>
+<a href="#contact">Contact</a>
+</nav>
+<a class="pill" href="#work">Explore Portfolio ↗</a>
+</div>
+</header>
+<main>
+<section class="hero" id="home">
+<div class="wrap hero-grid">
+<div>
+<div class="eyebrow">Game UI/UX · Visual Design · Unreal Engine</div>
+<h1>Designing<br><span>playful</span> worlds.</h1>
+<p class="lead">I'm Yasaman Razavi — a junior game-focused creative with a background in Unreal Engine development and a passion for clear, expressive player experiences.</p>
+<div class="actions">
+<a class="pill" href="#work">View concept work ↗</a>
+<a class="outline" href="#contact">Get in touch</a>
+</div>
+<div class="status"><i></i>Open to remote project opportunities</div>
+</div>
+<div class="hero-art">
+<img src="portfolio-art.png" alt="Illustrated fantasy game portfolio artwork in a pink and violet palette">
+<div class="art-label">Visual direction · Personal portfolio artwork</div>
+</div>
+</div>
+</section>
+<section class="section" id="about">
+<div class="wrap">
+<div class="section-head">
+<div>
+<div class="kicker">A little about me</div>
+<h2>Creative thinking, player-first mindset.</h2>
+</div>
+</div>
+<div class="about-grid">
+<article class="panel">
+<p>My path into games combines hands-on Unreal Engine learning with an interest in how interfaces guide, inform and delight players. I enjoy turning a feature's purpose into a visual flow that feels intuitive and cohesive.</p>
+<p>I'm currently building my game UI/UX portfolio through self-initiated concept studies, while bringing a developer's perspective to implementation-ready design.</p>
+<div class="tagrow">
+<span class="tag">Game interfaces</span>
+<span class="tag">Player experience</span>
+<span class="tag">Visual systems</span>
+<span class="tag">Developer mindset</span>
+</div>
+</article>
+<article class="panel" id="skills">
+<div class="kicker">Tools & skills</div>
+<div class="skills">
+<div class="skill"><strong>Figma</strong><small>Interface layouts & prototypes</small></div>
+<div class="skill"><strong>Photoshop</strong><small>Visual assets & composition</small></div>
+<div class="skill"><strong>Illustrator</strong><small>Vector graphics & UI elements</small></div>
+<div class="skill"><strong>Unreal Engine</strong><small>Editor & game workflows</small></div>
+<div class="skill"><strong>C++</strong><small>Gameplay programming</small></div>
+<div class="skill"><strong>Blueprint</strong><small>Visual scripting</small></div>
+</div>
+</article>
+</div>
+</div>
+</section>
+
+<section class="section" id="work">
+<div class="wrap">
+<div class="section-head">
+<div>
+<div class="kicker">Selected portfolio studies</div>
+<h2>Game UI concepts</h2>
+<p class="sub">Self-initiated design exercises created to demonstrate interface thinking, hierarchy and visual direction. These are concept studies, not shipped client work.</p>
+</div>
+</div>
+<div class="projects">
+
+<article class="project">
+<div class="mock">
+<div class="phone">
+<div class="ui-top"></div>
+<div class="ui-line"></div>
+<div class="ui-line" style="width:75%"></div>
+<div class="ui-circles"><i></i><i></i><i></i></div>
+<div class="ui-button"></div>
+<div class="ui-line"></div>
+</div>
+<span class="mocknote">Battle · Garage · Offers</span>
+</div>
+<div class="projectbody">
+<h3>Tank Busters — UI study</h3>
+<p>A mobile action-game interface exploration: garage navigation, upgrade cards, event panels and clear calls to action.</p>
+<span class="concept">Concept project · 01</span>
+</div>
+</article>
+
+<article class="project">
+<div class="mock race">
+<div class="phone wide">
+<div class="ui-top"></div>
+<div style="display:flex;gap:7px">
+<div style="height:45px;flex:1;background:#ffffff24;border-radius:7px"></div>
+<div style="height:45px;flex:1;background:#ff70bd55;border-radius:7px"></div>
+</div>
+<div class="ui-line"></div>
+<div class="ui-button"></div>
+</div>
+<span class="mocknote">Race · Garage · Results</span>
+</div>
+<div class="projectbody">
+<h3>Racing game — UI study</h3>
+<p>A compact visual system for car selection, race preparation and post-race results, designed for quick mobile scanning.</p>
+<span class="concept">Concept project · 02</span>
+</div>
+</article>
+
+<article class="project">
+<div class="mock fantasy">
+<div class="phone">
+<div class="ui-top"></div>
+<div class="ui-line"></div>
+<div style="height:48px;border-radius:8px;background:linear-gradient(135deg,#a88bff66,#ff70bd66);margin:9px 0"></div>
+<div class="ui-line"></div>
+<div class="ui-button"></div>
+</div>
+<span class="mocknote">Quests · Inventory · Map</span>
+</div>
+<div class="projectbody">
+<h3>Fantasy adventure — UI study</h3>
+<p>A softer fantasy interface direction exploring quest cards, inventory hierarchy and readable progression cues.</p>
+<span class="concept">Concept project · 03</span>
+</div>
+</article>
+
+</div>
+<div class="note">
+<strong>Portfolio honesty note:</strong>
+The three projects above are illustrative concept studies. Replace or expand them with finished Figma/PSD mockups before presenting them as completed design deliverables.
+</div>
+</div>
+</section>
+<section class="section" id="experience">
+<div class="wrap">
+<div class="section-head">
+<div>
+<div class="kicker">Background</div>
+<h2>Experience & education</h2>
+</div>
+</div>
+<div class="timeline">
+
+<article class="item">
+<div class="meta">GAME DEVELOPMENT · TRAINING</div>
+<h3>Unreal Engine — Specialized Training</h3>
+<p>Three years of focused training in Unreal Engine, C++ and Blueprint, with practical work on small game projects.</p>
+</article>
+
+<article class="item">
+<div class="meta">GAME PROJECT CONTRIBUTION</div>
+<h3>Last Salv — Gameplay Attributes</h3>
+<p>Contributed to gameplay attributes as part of a game project, gaining practical exposure to gameplay systems and team workflows.</p>
+</article>
+
+<article class="item">
+<div class="meta">EDUCATION</div>
+<h3>Bachelor's degree — Management</h3>
+<p>Academic background in Management.</p>
+</article>
+
+<article class="item">
+<div class="meta">CURRENT FOCUS</div>
+<h3>Game UI/UX portfolio development</h3>
+<p>Developing self-initiated mobile game interface concepts and strengthening the bridge between visual design and implementation.</p>
+</article>
+
+</div>
+</div>
+</section>
+
+<section class="section" id="contact">
+<div class="wrap">
+<div class="contact">
+<div>
+<div class="kicker">Let's create something memorable</div>
+<h2>Have a game in mind?</h2>
+<p>I'm open to remote collaborations and project-based opportunities.</p>
+<p style="margin-top:10px;font-size:13px">
+Email:
+<a href="mailto:ysamnrzv@gmail.com"><strong>ysamnrzv@gmail.com</strong></a>
+· Telegram:
+<a href="https://t.me/ysamn_rz" target="_blank" rel="noopener"><strong>@ysamn_rz</strong></a>
+· Location: Iran
+</p>
+</div>
+<a class="pill" href="mailto:ysamnrzv@gmail.com?subject=Game%20UI%2FUX%20Opportunity">Let's talk ↗</a>
+</div>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="wrap">© <span id="year">2026</span> Yasaman Razavi · Game UI/UX Portfolio</div>
+</footer>
+
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
